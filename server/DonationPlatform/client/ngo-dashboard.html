@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NGO Dashboard — CharityFlow</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="site-nav" data-nav></header>
+
+  <main>
+    <div class="page-header">
+      <div>
+        <h1>NGO Dashboard</h1>
+        <p>Browse donations and manage the ones you have accepted.</p>
+      </div>
+      <div class="role-toggle" id="viewToggle">
+        <button type="button" data-view="available" class="active">Available</button>
+        <button type="button" data-view="claimed">My Claims</button>
+      </div>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+      <div>
+        <label for="filterCategory">Category</label>
+        <select id="filterCategory">
+          <option value="">Any</option>
+          <option value="clothing">Clothing</option>
+          <option value="food">Food</option>
+          <option value="books">Books</option>
+          <option value="electronics">Electronics</option>
+          <option value="toys">Toys</option>
+          <option value="furniture">Furniture</option>
+          <option value="medical">Medical</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div>
+        <label for="filterLocation">Location contains</label>
+        <input type="text" id="filterLocation" placeholder="e.g. Pune" />
+      </div>
+      <div>
+        <label for="filterTag">Tag</label>
+        <input type="text" id="filterTag" placeholder="e.g. winter" />
+      </div>
+    </div>
+
+    <div id="donationsContainer" class="donation-grid"></div>
+    <div id="emptyState" class="empty-state" style="display:none">
+      <h3>No donations match right now</h3>
+      <p>Try adjusting the filters or check back later.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">CharityFlow &middot; a student project</footer>
+
+  <script src="scripts/api.js"></script>
+  <script src="scripts/nav.js"></script>
+  <script src="scripts/ngo-dashboard.js"></script>
+</body>
+</html>

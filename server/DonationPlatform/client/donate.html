@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Submit a Donation — CharityFlow</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="site-nav" data-nav></header>
+
+  <main>
+    <div class="auth-block">
+      <h1>Submit a Donation</h1>
+      <p class="muted small">
+        Fill in the details and upload a photo. NGOs will see your listing
+        right after you submit.
+      </p>
+
+      <form id="donationForm" enctype="multipart/form-data">
+        <label for="itemName">Item Name</label>
+        <input type="text" id="itemName" placeholder="e.g. Winter jackets (3)" required />
+
+        <label for="itemDescription">Description</label>
+        <textarea id="itemDescription" placeholder="Condition, quantity, any notes." required></textarea>
+
+        <label for="itemCategory">Category</label>
+        <select id="itemCategory" required>
+          <option value="clothing">Clothing</option>
+          <option value="food">Food</option>
+          <option value="books">Books</option>
+          <option value="electronics">Electronics</option>
+          <option value="toys">Toys</option>
+          <option value="furniture">Furniture</option>
+          <option value="medical">Medical supplies</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="itemTags">Tags (comma separated, optional)</label>
+        <input type="text" id="itemTags" placeholder="winter, kids, urgent" />
+
+        <label for="itemLocation">Drop-off / Pickup Location</label>
+        <input type="text" id="itemLocation" placeholder="Leave blank to use your saved location" />
+
+        <label for="itemImage">Photo (optional)</label>
+        <input type="file" id="itemImage" accept="image/*" />
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <p id="donationResponse" class="message"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">CharityFlow &middot; a student project</footer>
+
+  <script src="scripts/api.js"></script>
+  <script src="scripts/nav.js"></script>
+  <script src="scripts/donate.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login — CharityFlow</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="site-nav" data-nav></header>
+
+  <main>
+    <div class="auth-block">
+      <h1>Login</h1>
+      <p class="muted small">Choose your account type and sign in.</p>
+
+      <div class="role-toggle" id="roleToggle">
+        <button type="button" data-role="user" class="active">Donor</button>
+        <button type="button" data-role="ngo">NGO</button>
+      </div>
+
+      <form id="loginForm">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" placeholder="you@example.com" required />
+
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required minlength="6" />
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p id="response" class="message"></p>
+
+      <p class="mt-2 small">
+        Don't have an account?
+        <a href="register.html">Register as Donor</a> or
+        <a href="register-ngo.html">Register an NGO</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">CharityFlow &middot; a student project</footer>
+
+  <script src="scripts/api.js"></script>
+  <script src="scripts/nav.js"></script>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>
